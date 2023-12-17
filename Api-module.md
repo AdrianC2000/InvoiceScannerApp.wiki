@@ -1,2 +1,2 @@
 ### Api module
-Documentation for the `api ` module
+Documentation for the `api` module
