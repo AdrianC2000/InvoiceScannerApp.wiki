@@ -24,3 +24,4 @@ To correctly setup the application, the following steps are required:
    7. Copy the JSON file path, and put it into your environmental variables under **"GOOGLE_APPLICATION_CREDENTIALS"** key. 
    8. Enable Cloud Vision API to be used in your project (APIs & Services -> Enabled APIs & Services -> Enable APIs & Services -> Cloud Vision API -> Enable)
 
+After a setup run app.py and go under http://localhost:5000/doc to see the endpoints documentation.
