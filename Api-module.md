@@ -1,9 +1,8 @@
-# Api module
 Documentation for the `api` module - actual supported endpoints below.
 
 For swagger run the application locally and go to http://localhost:5000/doc
 
-## Version: 1.0
+**Version: 1.0**
 
 ### /healthcheck/
 
