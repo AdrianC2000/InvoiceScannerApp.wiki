@@ -7,12 +7,13 @@ For swagger run the application locally and go to http://localhost:5000/doc
 
 ### /healthcheck/
 
-#### GET
-##### Description:
+**GET**
+
+**Description:**
 
 Check if application is up
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
@@ -20,18 +21,19 @@ Check if application is up
 
 ### /invoices/
 
-#### POST
-##### Description:
+**POST**
+
+**Description:**
 
 Processing multiple invoices
 
-##### Parameters
+**Parameters**
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
 | file | formData |  | Yes | [ file ] |
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
@@ -41,12 +43,13 @@ Processing multiple invoices
 
 ### /request/
 
-#### POST
-##### Description:
+**POST**
+
+**Description:**
 
 Send request with your invoice info to endpoint from settings.
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
@@ -54,24 +57,25 @@ Send request with your invoice info to endpoint from settings.
 
 ### /settings/
 
-#### POST
-##### Description:
+**POST**
+**Description:**
 
 Set new settings
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
 | 200 | Success |
 | 304 | Not modified |
 
-#### GET
-##### Description:
+**GET**
+
+**Description:**
 
 Get actual settings
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
@@ -79,12 +83,13 @@ Get actual settings
 
 ### /settings/customize_json
 
-#### POST
-##### Description:
+**POST**
+
+**Description:**
 
 Customize extracted invoice information by the current settings.
 
-##### Responses
+**Responses**
 
 | Code | Description |
 | ---- | ----------- |
