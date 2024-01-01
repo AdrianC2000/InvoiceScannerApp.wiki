@@ -4,7 +4,7 @@ For swagger run the application locally and go to http://localhost:5000/doc
 
 **Version: 1.0**
 
-### /healthcheck/
+## /healthcheck/
 
 **GET**
 
@@ -18,7 +18,7 @@ Check if application is up
 | ---- | ----------- |
 | 200 | Success |
 
-### /invoices/
+## /invoices/
 
 **POST**
 
@@ -40,7 +40,7 @@ Processing multiple invoices
 | 206 | Some of the results are not complete due to the input bad format - check messages for details |
 | 415 | One of the files is in the wrong format |
 
-### /request/
+## /request/
 
 **POST**
 
@@ -54,7 +54,7 @@ Send request with your invoice info to endpoint from settings.
 | ---- | ----------- |
 | 200 | Success |
 
-### /settings/
+## /settings/
 
 **POST**
 **Description:**
@@ -80,7 +80,7 @@ Get actual settings
 | ---- | ----------- |
 | 200 | Success |
 
-### /settings/customize_json
+## /settings/customize_json
 
 **POST**
 
