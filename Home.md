@@ -10,7 +10,7 @@ Here are the links to each module documentation:
 * [tests](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Tests-module)
 * [text handler](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Text-handler-module)
 
-# Setup
+## Setup
 To correctly setup the application, the following steps are required:
 1. **Dependencies installation** - simply install everything from the requirements.txt 
 2. **Poppler installation** - download the latest release from [here](https://github.com/oschwartz10612/poppler-windows/releases), then set the correct path in [config_consts.py](https://github.com/AdrianC2000/InvoiceScannerApp/blob/main/settings/config_consts.py). 
