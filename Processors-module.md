@@ -49,4 +49,4 @@ Returns KeyData object - object containing every found key value data:
 * currency
 * listing date
 
-<TODO: add diagram file>
+![InvoiceInfoProcessor diagram](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/f439450e-ad31-4c98-a5ad-37471351bb1d)
