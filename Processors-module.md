@@ -1,15 +1,15 @@
 # Processors module
 The application consists of 3 main processors:
-1. InvoiceInfoProcessor - general invoice processing
-2. TableDataProcessor - table processing
-3. KeyDataProcessor - key data processing
+1. **InvoiceInfoProcessor **- general invoice processing
+2. **TableDataProcessor **- table processing
+3. **KeyDataProcessor **- key data processing
 
 ## InvoiceInfoProcessor
 Facade for single invoice processing - serves for:
 * Prepares static configuration available in the whole project
-* Invoice preparation - using InvoiceStraightener and InvoiceFormatUnifier which fix the angle skew of the scanned invoice file and parse the invoice file to the ndarray object depending on the original file type
-* Calling TableDataProcessor
-* Calling KeyDataProcessor
+* Invoice preparation - using **InvoiceStraightener **and **InvoiceFormatUnifier **which fix the angle skew of the scanned invoice file and parse the invoice file to the ndarray object depending on the original file type
+* Calling **TableDataProcessor**
+* Calling **KeyDataProcessor**
 
 And then handling the output of previously called methods (i.e. exceptions)
 
