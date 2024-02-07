@@ -1,4 +1,3 @@
-# Processors module
 The application consists of 3 main processors:
 1. **InvoiceInfoProcessor**- general invoice processing
 2. **TableDataProcessor**- table processing
