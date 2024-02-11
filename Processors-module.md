@@ -6,7 +6,7 @@ The application consists of 3 main processors:
 ## InvoiceInfoProcessor
 Facade for single invoice processing - serves for:
 * Prepares static configuration available in the whole project
-* Invoice preparation - using **InvoiceStraightener** and **InvoiceFormatUnifier** which fix the angle skew of the scanned invoice file and parse the invoice file to the ndarray object depending on the original file type
+* Invoice preparation - using **InvoiceStraightener** which fixes the angle skew of the scanned invoice file
 * Calling **TableDataProcessor**
 * Calling **KeyDataProcessor**
 
@@ -48,4 +48,5 @@ Returns KeyData object - object containing every found key value data:
 * currency
 * listing date
 
-![InvoiceInfoProcessor diagram](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/54e9e198-f7ee-479d-bfa7-ff2f0eaf6c5f)
+![image](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/aa367c01-d078-4bcd-bd29-540dc9303c8b)
+
