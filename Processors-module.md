@@ -1,7 +1,7 @@
 The application consists of 3 main processors:
 1. **InvoiceInfoProcessor**- general invoice processing
-2. **TableDataProcessor**- table processing
-3. **KeyDataProcessor**- key data processing
+2. **[TableDataProcessor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Processors-module#tabledataprocessor)**- table processing
+3. **[KeyDataProcessor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Processors-module#keydataprocessor)**- key data processing
 
 ## InvoiceInfoProcessor
 Facade for single invoice processing - serves for:
