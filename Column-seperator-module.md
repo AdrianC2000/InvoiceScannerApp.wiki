@@ -12,7 +12,7 @@ Purpose of Column seperator module is to create a list of Column objects based o
    1. Column -> list of Position objects (cells in single column)
    2. Position -> starting_x, starting_y, ending_x, ending_y
 
-### Example with images
+**Example with images**
 1. Table image
 
 ![2 Extracted table](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/bd2b9808-59ae-4298-b44a-e0d39887e6a5)
@@ -41,7 +41,7 @@ The procedure is as follows:
 3. Calculating first and last points that creates that line (so most left and right points x and y coordinates)
 4. Calculating the angle based on those two points and rotating the whole table by that angle
 
-### Example with image
+**Example with image**
 
 ![image](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/08d3860d-5465-4128-9edc-595b4c5c7672)
 
@@ -56,7 +56,7 @@ Besides calculating the contours, ContoursDefiner class also calculates fixed co
 1. For horizontal lines mean y coordinate is calculated
 2. For vertical lines mean x coordinate is calculated
 
-### Example with image
+**Example with image**
 
 1. Extracted contours:
 
