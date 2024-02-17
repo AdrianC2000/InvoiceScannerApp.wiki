@@ -5,7 +5,7 @@ Purpose of Column seperator module is to create a list of Column objects based o
 2. Image is processed:
    1. Table image is transformed into the binary image
    2. Using [ImageRotator](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module/_edit#imagerotator) class binary image skew angle is calculated and fixed
-3. Using [ContourDefiner](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module/_edit#contourdefiner) class:
+3. Using [ContoursDefiner](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module/_edit#contourdefiner) class:
    1. Table's contours are calculated
    2. Table's contours positions are recalculated - single line position is calculated based on the mean coordinates values, so the contours are even and straight
 5. Then list of Column objects is prepared and returned:
@@ -34,5 +34,34 @@ Purpose of Column seperator module is to create a list of Column objects based o
 ![6 Table with bounding boxes](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/ec4d402c-809a-41c4-96f8-faab5e30e2e9)
 
 ## ImageRotator 
+Image rotator receives a table image and fix its skew angle - often scanned invoice are not scanned perfectly straight, so this class fixes this. 
+The procedure is as follows:
+1. Separate horizontal lines of the table using ContourDefiner 
+2. Getting first horizontal lines (so the line above the header row)
+3. Calculating first and last points that creates that line (so most left and right points x and y coordinates)
+4. Calculating the angle based on those two points and rotating the whole table by that angle
 
-## ContourDefiner 
+### Example with image
+
+![image](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/08d3860d-5465-4128-9edc-595b4c5c7672)
+
+## ContoursDefiner 
+ContoursDefiner is a class that extracts contours from the table image. The contours are extracted as the ndarray. This class also removes the redundant part of the table (in the current approach only rectangular table content is processed because the below part is commonly a table summarization, which right now is not processed). 
+
+Using the cv2 library horizontal and vertical lines are extracted:
+
+`contours, _ = cv2.findContours(table_contours_image, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)`
+
+Besides calculating the contours, ContoursDefiner class also calculates fixed contours, so that every cell is a rectangle. Each horizontal and vertical line is separated, and then:
+1. For horizontal lines mean y coordinate is calculated
+2. For vertical lines mean x coordinate is calculated
+
+### Example with image
+
+1. Extracted contours:
+
+![4 Original contours](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/07a0b176-7a1c-40dd-936b-2a999e4e8b18)
+
+2. Fixed contours (with redundant table's part removed):
+
+![5 Fixed contours](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/52f36f97-4030-4929-ac3c-672f23103565)
