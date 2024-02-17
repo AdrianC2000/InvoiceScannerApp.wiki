@@ -5,8 +5,9 @@ Purpose of Column seperator module is to create a list of Column objects based o
 2. Image is processed:
    1. Table image is transformed into the binary image
    2. Using ImageRotator class binary image skew angle is calculated and fixed
-3. Using ContourDefiner class table's contours are calculated
-4. Then table's contours positions are recalculated - single line position is calculated based on the mean coordinates values, so the contours are even and straight
+3. Using ContourDefiner class:
+   1. Table's contours are calculated
+   2. Table's contours positions are recalculated - single line position is calculated based on the mean coordinates values, so the contours are even and straight
 5. Then list of Column objects is prepared and returned:
    1. Column -> list of Position objects (cells in single column)
    2. Position -> starting_x, starting_y, ending_x, ending_y
