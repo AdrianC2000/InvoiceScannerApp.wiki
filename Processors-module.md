@@ -14,7 +14,7 @@ And then handling the output of previously called methods (i.e. exceptions)
 
 ## TableDataProcessor
 Facade for the table processing - functionalities:
-* Table extraction using **TableExtractor**
+* Table extraction using **[TableExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#tableextractor)**
 * Cells and columns separation using **ColumnsSeperator**
 * Text in table positions calculation using **TextReader**
 * Read text alignment to the cells using **CellsCreator**
@@ -28,15 +28,15 @@ Returning ParsedTable object - the list of TableProduct objects (each row of the
 
 ## KeyDataProcessor
 Facade for the key data processing - functionalities:
-* Blocks extracting using **BlocksExtractor**
+* Blocks extracting using **[BlocksExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#blocksextractor)**
 * Blocks containing key words extraction using **BlockClassifier**
 * Separating blocks with buyer and seller key words from the rest (required due to the different processing)
 * Preliminary key data extraction (preliminary extraction means finding the key values that are in the same blocks as corresponding key words):
-  * Extracting preliminary person values using **PersonValuesExtractor**
-  * Extracting preliminary rest key values using **KeyValuesExtractor**
+  * Extracting preliminary person values using **[PersonValuesExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#personvaluesextractor)**
+  * Extracting preliminary rest key values using **[KeyValuesExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#personvaluesextractor)**
 * Final key data extraction (only in cases where preliminary key data extraction did not deliver data for every key word)
-  * Extracting final person values using **PersonValuesExtractor**
-  * Extracting final rest key values using **KeyValuesExtractor**
+  * Extracting final person values using **[PersonValuesExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#personvaluesextractor)**
+  * Extracting final rest key values using **[KeyValuesExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#personvaluesextractor)**
 * Merging preliminary and final results
 
 Returns KeyData object - object containing every found key value data:
