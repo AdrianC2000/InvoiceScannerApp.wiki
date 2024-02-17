@@ -4,8 +4,8 @@ Purpose of Column seperator module is to create a list of Column objects based o
 1. Class receives a table image, that was previously extracted
 2. Image is processed:
    1. Table image is transformed into the binary image
-   2. Using ImageRotator class binary image skew angle is calculated and fixed
-3. Using ContourDefiner class:
+   2. Using [ImageRotator](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module/_edit#imagerotator) class binary image skew angle is calculated and fixed
+3. Using [ContourDefiner](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module/_edit#contourdefiner) class:
    1. Table's contours are calculated
    2. Table's contours positions are recalculated - single line position is calculated based on the mean coordinates values, so the contours are even and straight
 5. Then list of Column objects is prepared and returned:
