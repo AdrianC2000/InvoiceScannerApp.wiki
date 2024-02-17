@@ -1,6 +1,6 @@
 Purpose of Column seperator module is to create a list of Column objects based on the table image
 
-## Columns separator
+## ColumnsSeparator
 1. Class receives a table image, that was previously extracted
 2. Image is processed:
    1. Table image is transformed into the binary image
@@ -32,6 +32,6 @@ Purpose of Column seperator module is to create a list of Column objects based o
 
 ![6 Table with bounding boxes](https://github.com/AdrianC2000/InvoiceScannerApp/assets/56027544/ec4d402c-809a-41c4-96f8-faab5e30e2e9)
 
-## Image Rotator 
+## ImageRotator 
 
-## Contour Definer 
+## ContourDefiner 
