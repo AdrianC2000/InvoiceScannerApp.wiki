@@ -16,9 +16,9 @@ And then handling the output of previously called methods (i.e. exceptions)
 Facade for the table processing - functionalities:
 * Table extraction using **[TableExtractor](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Extractors-module#tableextractor)**
 * Cells and columns separation using **[ColumnsSeperator](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Column-seperator-module#columnsseparator)**
-* Text in table positions calculation using **TextReader**
-* Read text alignment to the cells using **CellsCreator**
-* Aligned cells content merge into phrases using **WordsConverter**
+* Text in table positions calculation using **[TextReader](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Text-handler-module#textreader)**
+* Read text alignment to the cells using **[CellsCreator](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Text-handler-module#cellscreator)**
+* Aligned cells content merge into phrases using **[WordsConverter](https://github.com/AdrianC2000/InvoiceScannerApp/wiki/Text-handler-module#cellscreator)**
 * Headers classification using **HeadersClassifier**
 * Table removal from the invoice using **TableRemover**
 
