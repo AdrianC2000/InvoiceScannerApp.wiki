@@ -12,7 +12,8 @@ Here are the links to each module documentation:
 
 ## Setup
 To correctly setup the application, the following steps are required:
-1. **Dependencies installation** - simply install everything from the requirements.txt 
+1. Install **Python 3.12**
+1. **Dependencies installation** - simply install everything from the `requirements.txt` 
 2. **Poppler installation** - download the latest release from [here](https://github.com/oschwartz10612/poppler-windows/releases), then set the correct path in [config_consts.py](https://github.com/AdrianC2000/InvoiceScannerApp/blob/main/settings/config_consts.py). 
 3. **Google Cloud Vision API setup**
    1. Create [Google Cloud](https://cloud.google.com/) account
